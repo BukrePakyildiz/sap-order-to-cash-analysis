@@ -1,4 +1,3 @@
-# sap-order-to-cash-analysis
 # SAP Order-to-Cash Process Analysis
 
 > 🚧 In progress — analysis and recommendations are being added.
