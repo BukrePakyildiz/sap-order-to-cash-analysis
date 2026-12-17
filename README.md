@@ -154,12 +154,14 @@ The [Data Studio dashboard](https://datastudio.google.com/reporting/15bdb53e-49c
 
 ```
 sap-order-to-cash-analysis/
-├── 01_data_generation.ipynb   # Synthetic SAP SD data (MARA, KNA1, VBAK, VBAP, LIKP, VBRK)
+├── 01_data_generation.ipynb   # Synthetic SAP SD data generation
 ├── 02_analysis.ipynb          # SQL analysis (DuckDB) and reporting tables
-├── data/                      # Generated SAP-style tables as CSV
+├── MARA.csv, KNA1.csv         # Master data
+├── VBAK.csv, VBAP.csv         # Sales orders and returns
+├── LIKP.csv                   # Deliveries
+├── VBRK.csv                   # Invoices and credit memos
 └── README.md
 ```
-
 **To reproduce:** open `01_data_generation.ipynb` in Google Colab and run all cells. A fixed random seed (42) guarantees the same data every time.
 
 ---
